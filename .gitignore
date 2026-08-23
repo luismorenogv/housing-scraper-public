@@ -1,0 +1,14 @@
+config.json
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.chrome-profile/
+debug_screenshots/
+*.json
+!config.example.json
+*.txt
+!requirements.txt
+*.html

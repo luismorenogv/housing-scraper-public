@@ -1,0 +1,26 @@
+{
+  "profile": {
+    "name": "Your name",
+    "age": 25,
+    "gender": "male",
+    "occupation": "student",
+    "languages": [
+      "English"
+    ],
+    "tenant_count": 1,
+    "summary": "I am tidy, respectful and looking for a calm place to live."
+  },
+  "search": {
+    "facebook_max_rent_eur": 700,
+    "kamernet_max_rent_eur": 800,
+    "direct_listing_max_rent_eur": 1000,
+    "criteria": "A room, studio or apartment in Eindhoven or a nearby commutable town, available soon for at least three months. Municipal registration must be possible."
+  },
+  "messages": {
+    "instructions": "Use one relevant detail from the ad when it fits naturally. Keep the message informal, friendly and polite, like a social media chat.",
+    "contact_intro_english": "I am a tidy and respectful tenant looking for a place in the Eindhoven area.",
+    "contact_intro_spanish": "Soy una persona limpia y respetuosa que busca alojamiento en la zona de Eindhoven.",
+    "viewing_request_english": "Would it be possible to arrange a viewing?",
+    "viewing_request_spanish": "¿Sería posible organizar una visita?"
+  }
+}

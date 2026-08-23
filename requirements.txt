@@ -1,0 +1,6 @@
+openai>=1.0,<3
+python-telegram-bot>=20,<23
+selenium>=4.15,<5
+selenium-stealth>=1.0.6,<2
+setuptools>=68
+undetected-chromedriver>=3.5.5,<4
