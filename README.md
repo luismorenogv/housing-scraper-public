@@ -1,6 +1,6 @@
-# Eindhoven housing scraper
+# Housing scraper (Facebook, Kamernet and Vestide)
 
-Collects new Eindhoven-area listings from Facebook Groups, Kamernet and
+Collects new listings from Facebook Groups, Kamernet and
 Vestide. It can screen Facebook/Kamernet posts with OpenAI
 and send matching listings to Telegram.
 
